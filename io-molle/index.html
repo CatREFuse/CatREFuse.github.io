@@ -1,14 +1,51 @@
-<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>I/O Molle · 使用帮助</title><link rel="stylesheet" href="style.css">
-<nav><a href="index.html">I/O Molle</a><a href="en.html" lang="en">English</a><a href="privacy.html">隐私政策</a></nav>
-<header><div class="inner"><div><strong>Mac 使用帮助</strong><h1>用鼠标中键<br>替代触控板手势</h1><p>按住滚轮，再移动鼠标。切换桌面或查看窗口时，指针会留在按下的位置。</p></div></div></header>
-<main><section class="guide"><div><h2>第一次用，从这里开始</h2>
-<p>请使用支持标准中键的鼠标和 macOS 13 或更高版本。打开应用后，点击菜单栏里的鼠标图标。按系统提示前往「隐私与安全性」，允许 I/O Molle 控制电脑。</p>
-<dl><dt>按住上拖</dt><dd>打开调度中心，查看所有窗口。</dd><dt>按住下拖</dt><dd>查看当前应用的窗口。单击中键也能打开这个视图。</dd><dt>按住横拖</dt><dd>切换到相邻桌面。每次按住触发一次，松开后可以再次操作。</dd></dl></div>
-<img src="menu.png" alt="I/O Molle 菜单栏的手势、左右方向和触发距离设置"></section>
-<section><h2>常见问题</h2>
-<details open><summary>左右方向和我的习惯相反，怎么调？</summary><p>在菜单栏的「左右方向」中切换模式。「自然」模式向左拖动会看到右侧桌面，「同向」模式向左拖动会切到左侧桌面。</p></details>
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141914">
+<title>I/O Molle · 用鼠标中键替代触控板手势</title>
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<script defer src="demo.js"></script></head><body>
+<nav><div class="wrap"><a class="brand" href="index.html"><img src="icon.png" alt="" width="45" height="45">I/O Molle</a>
+<a href="en.html" lang="en">English</a>
+<a href="index.html#support">技术支持</a></div></nav>
+
+<header>
+<div class="photo"><img src="mouse.jpg" alt=""><i></i></div>
+<div class="wrap"><div class="headline">
+<h1>用鼠标中键<br>替代触控板手势</h1>
+<p>按住滚轮，左右拖动切换桌面，上下拖动查看窗口。松开手，指针还在原处。</p>
+<a class="cta" href="#demo">试试手势 <span>↓</span></a><small>macOS 13+</small>
+</div></div>
+</header>
+<main>
+<section id="demo"><div class="wrap split">
+<div><h2>按住，拖一下</h2>
+<p>拖动橙色按钮，试试四个方向。点一下按钮，模拟单击中键查看当前应用的所有窗口。</p>
+<form>
+<fieldset><legend>左右方向</legend><label><input type="radio" name="mode" value="natural" checked><span>自然</span></label><label><input type="radio" name="mode" value="same" ><span>同向</span></label></fieldset>
+<fieldset><legend>触发距离</legend><label><input type="radio" name="distance" value="22" ><span>短</span></label><label><input type="radio" name="distance" value="42" checked><span>中</span></label><label><input type="radio" name="distance" value="72" ><span>长</span></label></fieldset>
+</form>
+<small>仅在此页演示，不会切换你的桌面。</small></div>
+<div class="pad">
+<span id="up">调度中心</span>
+<span id="left">右侧桌面</span>
+<span id="right">左侧桌面</span>
+<span id="down">App Exposé</span>
+<div class="axis"><i></i></div>
+<button id="knob" aria-label="拖动、按方向键或单击以模拟中键"><i></i></button>
+<output aria-live="polite">单击或拖动中键</output></div>
+</div></section>
+<section class="wrap split help">
+<figure><img src="menu.png" alt="I/O Molle 菜单栏设置" width="837" height="1170"></figure>
+<div><h2>从菜单栏开始</h2>
+<p>连接带标准中键的鼠标，打开 I/O Molle。点击菜单栏的鼠标图标，按提示在「隐私与安全性」中允许控制电脑。每次按住中键只触发一次手势，松开后即可再次操作。</p>
+<h3>常见问题</h3>
+<details><summary>左右方向和我的习惯相反，怎么调？</summary><p>在菜单栏的「左右方向」中切换模式。「自然」模式向左拖动会看到右侧桌面，「同向」模式向左拖动会切到左侧桌面。</p></details>
 <details><summary>按住中键没有反应怎么办？</summary><p>检查菜单栏是否显示「手势已开启」。确认鼠标驱动将滚轮按键设为标准中键。打开「系统设置 → 键盘 → 键盘快捷键 → 调度中心」，确认 Control 加四个方向键的快捷键已启用。也可以把触发距离改为「短」。</p></details>
 <details><summary>为什么只能查看窗口，不能切换桌面？</summary><p>先打开调度中心，在当前显示器上新增一个桌面。把指针放到这台显示器上，再向有相邻桌面的方向切换。</p></details>
-<details><summary>怎样恢复普通中键点击？</summary><p>点击菜单栏中的「暂停手势」或退出应用。需要再次使用时，点「恢复手势」或重新启动应用。</p></details></section>
-<section id="support"><h2>联系支持</h2><p>反馈问题时，请说明 macOS 版本、鼠标型号、操作方向和实际结果。请勿发送密码或其他敏感资料。</p><p><a href="mailto:anlocetic@foxmail.com">anlocetic@foxmail.com</a></p></section></main>
-<footer>I/O Molle <a href="privacy.html">隐私政策</a></footer></html>
+<details><summary>怎样恢复普通中键点击？</summary><p>点击菜单栏中的「暂停手势」或退出应用。需要再次使用时，点「恢复手势」或重新启动应用。</p></details></div>
+</section>
+<section id="support"><div class="wrap"><h2>联系支持</h2><p>反馈问题时，请说明 macOS 版本、鼠标型号、操作方向和实际结果。请勿发送密码或其他敏感资料。</p><p><a href="mailto:anlocetic@foxmail.com">anlocetic@foxmail.com</a></p></div></section>
+</main>
+<footer><div class="wrap"><b>I/O Molle</b><a href="privacy.html">隐私政策</a></div></footer>
+</body></html>
