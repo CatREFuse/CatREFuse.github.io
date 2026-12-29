@@ -75,3 +75,8 @@ header small{color:#ccc}.cta{border-radius:30px;padding-inline:26px}
 label span:hover,#support a:hover,article a:hover{opacity:.72}
 @media(max-width:850px){.photo img{width:150%}.headline{padding-top:14px}}
 
+
+.headline h1{margin-bottom:36px}
+html[lang=en] .headline h1{font-size:min(4.35vw,72px)}
+.help h2{margin-bottom:22px}
+@media(max-width:850px){html[lang=en] .headline h1{font-size:min(8.5vw,54px)}}
