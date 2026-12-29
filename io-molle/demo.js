@@ -22,7 +22,7 @@ function configure() {
 function show(index) {
     fired = true;
     actions[index].classList.add('on');
-    output.textContent = (english ? 'Pointer locked · ' : '指针固定 · ') + actions[index].textContent;
+    output.textContent = actions[index].textContent;
 }
 form.addEventListener('change', configure);
 knob.addEventListener('pointerdown', e=>{

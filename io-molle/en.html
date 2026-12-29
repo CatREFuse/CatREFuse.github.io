@@ -3,8 +3,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#151515">
 <title>I/O Molle · Trackpad gestures with your mouse</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=2">
-<script defer src="demo.js?v=2"></script></head><body>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=3">
+<script defer src="demo.js?v=3"></script></head><body>
 <nav><div class="wrap"><a class="brand" href="en.html"><img src="icon.png" alt="" width="45" height="45">I/O Molle</a>
 <a href="index.html" lang="zh-Hans">中文</a>
 <a href="en.html#support">Support</a></div></nav>
@@ -13,19 +13,19 @@
 <div class="photo"><img src="mouse.jpg" alt=""></div>
 <div class="wrap"><div class="headline">
 <h1>Trackpad gestures<br>with your mouse</h1>
-<p>Hold the middle button. Drag sideways to switch Spaces or vertically to see windows. Your pointer stays put.</p>
-<a class="cta" href="#demo">Try the gestures</a><small>macOS 13+</small>
+<p>Hold the middle button. Drag sideways for Spaces, up or down for windows.</p>
+<a class="cta" href="#demo">Try it</a><small>macOS 13+</small>
 </div></div>
 </header>
 <main>
 <section id="demo"><div class="wrap split">
-<div><h2>Hold and drag</h2>
-<p>Drag the black button in any direction. Click it to simulate a middle click and reveal the current app’s windows.</p>
+<div><h2>Gesture preview</h2>
+<p>Click or drag down for App Exposé.</p>
 <form>
-<fieldset><legend>Horizontal direction</legend><label><input type="radio" name="mode" value="natural" checked><span>Natural</span></label><label><input type="radio" name="mode" value="same" ><span>Same direction</span></label></fieldset>
+<fieldset><legend>Horizontal direction</legend><label><input type="radio" name="mode" value="natural" checked><span>Natural</span></label><label><input type="radio" name="mode" value="same" ><span>Direct</span></label></fieldset>
 <fieldset><legend>Drag distance</legend><label><input type="radio" name="distance" value="22" ><span>Short</span></label><label><input type="radio" name="distance" value="42" checked><span>Medium</span></label><label><input type="radio" name="distance" value="72" ><span>Long</span></label></fieldset>
 </form>
-<small>This demo won’t switch your actual desktop.</small></div>
+</div>
 <div class="pad">
 <span id="up">Mission Control</span>
 <span id="left">Right Space</span>
@@ -33,19 +33,15 @@
 <span id="down">App Exposé</span>
 
 <button id="knob" aria-label="Drag, use arrow keys or click to simulate the middle button">Drag</button>
-<output aria-live="polite">Click or drag the middle button</output></div>
+<output aria-live="polite"></output></div>
 </div></section>
 <section class="wrap split help">
 <figure><img src="menu.png" alt="I/O Molle menu in Simplified Chinese" width="837" height="1170"></figure>
-<div><h2>In the menu bar</h2>
-<p>Connect a mouse with a standard middle button. Open I/O Molle and click its menu bar icon. Allow control in Privacy &amp; Security when prompted. Release the button between gestures. The app menu is in Simplified Chinese.</p>
-<h3>Common questions</h3>
-<details><summary>How do I reverse horizontal gestures?</summary><p>Open 左右方向. With 自然 (Natural), drag left to move to the Space on the right. With 同向 (Same direction), drag left to move left.</p></details>
-<details><summary>Why is nothing happening?</summary><p>Check that your mouse software assigns the wheel button to middle click. In System Settings → Keyboard → Keyboard Shortcuts → Mission Control, enable Control and the arrow keys for Mission Control, Application windows and moving left or right a Space. Select 短 for a shorter drag.</p></details>
-<details><summary>Why can’t I switch Spaces?</summary><p>Create another desktop in Mission Control on the current display. Drag toward an adjacent desktop using your selected direction mode.</p></details>
-<details><summary>How do I restore normal middle clicks?</summary><p>Choose 暂停手势 in the menu bar to pause gestures. Choose 恢复手势 to resume.</p></details></div>
+<div><h2>Menu bar settings</h2>
+<p>One action per press. The pointer stays put. The menu is in Simplified Chinese.</p>
+<h3>FAQ</h3><details><summary>Middle button not responding?</summary><p>Check control permission, middle-click mapping and the Control + arrow shortcuts for Mission Control.</p></details><details><summary>Can’t switch Spaces?</summary><p>You need two desktops on the same display.</p></details><details><summary>Direction reversed?</summary><p>Drag left in Natural (自然) to see the Space on the right. Direct (同向) goes left.</p></details><details><summary>Restore middle click?</summary><p>Select 暂停手势 in the menu bar.</p></details></div>
 </section>
-<section id="support"><div class="wrap"><h2>Contact support</h2><p>Include your macOS version, mouse model, gesture direction and what happened. Leave out passwords and sensitive information.</p><p><a href="mailto:anlocetic@foxmail.com">anlocetic@foxmail.com</a></p></div></section>
+<section id="support"><div class="wrap"><h2>Support</h2><p><a href="mailto:anlocetic@foxmail.com">anlocetic@foxmail.com</a></p></div></section>
 </main>
 <footer><div class="wrap"><b>I/O Molle</b><a href="privacy-en.html">Privacy policy</a></div></footer>
 </body></html>
