@@ -1,26 +1,26 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#141914">
+<meta name="theme-color" content="#151515">
 <title>I/O Molle · Trackpad gestures with your mouse</title>
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
-<script defer src="demo.js"></script></head><body>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=2">
+<script defer src="demo.js?v=2"></script></head><body>
 <nav><div class="wrap"><a class="brand" href="en.html"><img src="icon.png" alt="" width="45" height="45">I/O Molle</a>
 <a href="index.html" lang="zh-Hans">中文</a>
 <a href="en.html#support">Support</a></div></nav>
 
 <header>
-<div class="photo"><img src="mouse.jpg" alt=""><i></i></div>
+<div class="photo"><img src="mouse.jpg" alt=""></div>
 <div class="wrap"><div class="headline">
 <h1>Trackpad gestures<br>with your mouse</h1>
 <p>Hold the middle button. Drag sideways to switch Spaces or vertically to see windows. Your pointer stays put.</p>
-<a class="cta" href="#demo">Try the gestures <span>↓</span></a><small>macOS 13+</small>
+<a class="cta" href="#demo">Try the gestures</a><small>macOS 13+</small>
 </div></div>
 </header>
 <main>
 <section id="demo"><div class="wrap split">
 <div><h2>Hold and drag</h2>
-<p>Drag the orange button in any direction. Click it to simulate a middle click and reveal the current app’s windows.</p>
+<p>Drag the black button in any direction. Click it to simulate a middle click and reveal the current app’s windows.</p>
 <form>
 <fieldset><legend>Horizontal direction</legend><label><input type="radio" name="mode" value="natural" checked><span>Natural</span></label><label><input type="radio" name="mode" value="same" ><span>Same direction</span></label></fieldset>
 <fieldset><legend>Drag distance</legend><label><input type="radio" name="distance" value="22" ><span>Short</span></label><label><input type="radio" name="distance" value="42" checked><span>Medium</span></label><label><input type="radio" name="distance" value="72" ><span>Long</span></label></fieldset>
@@ -31,8 +31,8 @@
 <span id="left">Right Space</span>
 <span id="right">Left Space</span>
 <span id="down">App Exposé</span>
-<div class="axis"><i></i></div>
-<button id="knob" aria-label="Drag, use arrow keys or click to simulate the middle button"><i></i></button>
+
+<button id="knob" aria-label="Drag, use arrow keys or click to simulate the middle button">Drag</button>
 <output aria-live="polite">Click or drag the middle button</output></div>
 </div></section>
 <section class="wrap split help">

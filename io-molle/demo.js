@@ -18,7 +18,6 @@ function configure() {
     const right = english ? 'Right Space' : '右侧桌面', left = english ? 'Left Space' : '左侧桌面';
     actions[2].textContent = natural ? right : left;
     actions[3].textContent = natural ? left : right;
-    pad.style.setProperty('--size',form.elements.distance.value * 2 + 'px');
 }
 function show(index) {
     fired = true;

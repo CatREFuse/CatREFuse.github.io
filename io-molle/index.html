@@ -1,26 +1,26 @@
 <!doctype html>
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#141914">
+<meta name="theme-color" content="#151515">
 <title>I/O Molle · 用鼠标中键替代触控板手势</title>
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
-<script defer src="demo.js"></script></head><body>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=2">
+<script defer src="demo.js?v=2"></script></head><body>
 <nav><div class="wrap"><a class="brand" href="index.html"><img src="icon.png" alt="" width="45" height="45">I/O Molle</a>
 <a href="en.html" lang="en">English</a>
 <a href="index.html#support">技术支持</a></div></nav>
 
 <header>
-<div class="photo"><img src="mouse.jpg" alt=""><i></i></div>
+<div class="photo"><img src="mouse.jpg" alt=""></div>
 <div class="wrap"><div class="headline">
 <h1>用鼠标中键<br>替代触控板手势</h1>
 <p>按住滚轮，左右拖动切换桌面，上下拖动查看窗口。松开手，指针还在原处。</p>
-<a class="cta" href="#demo">试试手势 <span>↓</span></a><small>macOS 13+</small>
+<a class="cta" href="#demo">试试手势</a><small>macOS 13+</small>
 </div></div>
 </header>
 <main>
 <section id="demo"><div class="wrap split">
 <div><h2>按住，拖一下</h2>
-<p>拖动橙色按钮，试试四个方向。点一下按钮，模拟单击中键查看当前应用的所有窗口。</p>
+<p>拖动黑色按钮，试试四个方向。点一下按钮，模拟单击中键查看当前应用的所有窗口。</p>
 <form>
 <fieldset><legend>左右方向</legend><label><input type="radio" name="mode" value="natural" checked><span>自然</span></label><label><input type="radio" name="mode" value="same" ><span>同向</span></label></fieldset>
 <fieldset><legend>触发距离</legend><label><input type="radio" name="distance" value="22" ><span>短</span></label><label><input type="radio" name="distance" value="42" checked><span>中</span></label><label><input type="radio" name="distance" value="72" ><span>长</span></label></fieldset>
@@ -31,8 +31,8 @@
 <span id="left">右侧桌面</span>
 <span id="right">左侧桌面</span>
 <span id="down">App Exposé</span>
-<div class="axis"><i></i></div>
-<button id="knob" aria-label="拖动、按方向键或单击以模拟中键"><i></i></button>
+
+<button id="knob" aria-label="拖动、按方向键或单击以模拟中键">中键</button>
 <output aria-live="polite">单击或拖动中键</output></div>
 </div></section>
 <section class="wrap split help">
