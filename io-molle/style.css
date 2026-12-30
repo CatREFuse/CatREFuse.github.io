@@ -1,50 +1,41 @@
-:root{color-scheme:light;--ink:#141414;--light:#505050;--base:#fff}
+:root{color-scheme:dark;background:#141414;color:#fff;font:17px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--base);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(ellipse 40% 110px at 50% 104%,#ffffff36,transparent)}
 a{color:inherit;text-decoration:none}
-a:hover,article a{color:#555}
+a:hover{color:#ccc}
 .wrap{width:min(88%,1160px);margin:auto}
-nav{background:white}
 nav .wrap,footer .wrap,.brand{display:flex;align-items:center;gap:28px}
-nav .wrap,footer .wrap{height:76px;font-size:15px}
-.brand,footer b{font:700 21px ui-monospace,monospace;letter-spacing:-.055em;margin-right:auto;gap:12px}
-header{position:relative;isolation:isolate;overflow:hidden;background:#171717;color:white}
-.photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+nav .wrap,footer .wrap{height:80px;font-size:15px}
+.brand,footer b{font-size:21px;font-weight:600;letter-spacing:-.025em;margin-right:auto;gap:10px;white-space:nowrap}
+header{position:relative;isolation:isolate;overflow:hidden;background:#171717}
+.photo{position:absolute;inset:0;z-index:-1;filter:grayscale(1)}
 .photo img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:32.8% 44%}
 .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 35%,#1114 54%,#1116)}
-header .wrap{min-height:clamp(490px,45vw,730px);display:grid;align-items:center;grid-template-columns:48% 52%;padding-block:60px}
+header .wrap{min-height:clamp(490px,47vw,760px);display:grid;align-items:center;grid-template-columns:48% 52%;padding-block:60px}
 .headline{grid-column:2}
-h1,h2,h3,p,figure{margin:0}
-h1,h2,h3{line-height:1.19;letter-spacing:-.04em;text-wrap:balance}
-h1{font-size:clamp(40px,5.7vw,92px);font-weight:700}
-:lang(en) h1{font-size:clamp(36px,4.85vw,78px);line-height:1.04}
-h2{font-size:clamp(32px,3.4vw,52px)}
-h3{font-size:22px;margin:38px 0 16px}
-p{color:var(--light);margin:18px 0;text-wrap:pretty}
-small,footer{font-size:14px;color:#626262}
-section{padding-block:clamp(60px,7.4vw,118px)}
-
-#support{text-align:center;background:#f5f5f5;padding-block:56px}#support h2{font-size:17px;color:#666;font-weight:500}
-#support p{max-width:38em;margin:20px auto 0}
-#support a{font-size:clamp(20px,2.5vw,36px);color:#555;font-weight:600}
+h1{font-size:clamp(40px,5.7vw,78px);line-height:1.12;font-weight:700;letter-spacing:-.03em}
+.headline h1{margin-bottom:28px}
+small,footer{font-size:14px;color:#bdbdbd}
+main{flex:1}
+#support{text-align:center;padding:clamp(48px,6vw,90px) 0}
+#support h2{font-size:16px;color:#bdbdbd;font-weight:500}
+#support p{margin-top:12px}
+#support a{font-size:clamp(18px,2.5vw,36px);font-weight:600;letter-spacing:-.02em}
 article{max-width:740px;width:88%;margin:auto;padding:9vh 0 14vh}
-article h1{margin-bottom:40px}
-article p{padding-top:20px;}
+article h1{margin-bottom:42px}
+article p{margin:24px 0;color:#ccc;text-wrap:pretty}
+article a{font-weight:600}
 @media(max-width:850px){
-nav .wrap,footer .wrap{height:66px;gap:16px;font-size:14px}.brand{font-size:18px;gap:6px}.brand img{width:37px;height:37px}
+nav .wrap,footer .wrap{height:66px;gap:16px;font-size:14px}
+.brand,footer b{font-size:18px;gap:6px}
+.brand img{width:37px;height:37px}
 .photo{position:relative;width:100%;height:clamp(226px,66vw,410px)}
+.photo img{width:150%}
 .photo:after{background:linear-gradient(transparent 62%,#171717)}
-header .wrap{display:block;min-height:auto;padding:0 0 50px}
-.headline{max-width:580px;margin:auto}
-h1{font-size:min(11vw,64px)}:lang(en) h1{font-size:min(9vw,56px)}
+header .wrap{display:block;min-height:auto;padding:14px 0 48px}
+.headline{max-width:580px;margin:auto;text-align:center}
+h1{font-size:min(11vw,62px)}
+.headline h1{margin-bottom:18px}
 }
-@media(max-width:390px){.brand{font-size:16px}.wrap{width:90%}nav .wrap{gap:11px}label span{padding:7px 11px}}
-.brand img,.photo{filter:grayscale(1)}
-header small{color:#ccc}
-#support a,article a{color:#111;font-weight:650}
-@media(max-width:850px){.photo img{width:150%}.headline{padding-top:14px}}
-
-
-.headline h1{margin-bottom:36px}
-html[lang=en] .headline h1{font-size:min(4.35vw,72px)}
-@media(max-width:850px){html[lang=en] .headline h1{font-size:min(8.5vw,54px)}}
+@media(max-width:390px){.brand,footer b{font-size:16px}.wrap{width:90%}nav .wrap{gap:11px}}
